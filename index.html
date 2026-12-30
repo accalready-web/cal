@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ปฏิทินงาน</title>
+<style>html,body{margin:0;height:100%}iframe{border:0;width:100%;height:100%}</style>
+</head>
+<body>
+<iframe id="f" title="ปฏิทินงาน"></iframe>
+<script>
+// วาง URL ของ web app (ลงท้าย /exec) ระหว่างเครื่องหมาย ' ' ห้ามใส่ key ในไฟล์นี้
+const APP = 'https://script.google.com/macros/s/AKfycbx1KjAtSsPXtEzA3kc6KyZCTOYaTiFrgOhNe4aKTlApRWAtYsIvbTVGpGJDrxnFaPvggg/exec';
+document.getElementById('f').src = APP + '?v=' + encodeURIComponent(location.hash.slice(1));
+</script>
+</body>
+</html>
